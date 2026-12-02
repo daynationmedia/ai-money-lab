@@ -515,3 +515,45 @@ img {
     font-size: 27px;
   }
 }
+/* STANDARD CONTENT PAGES */
+
+.page-container {
+  width: min(900px, 92%);
+  margin: 60px auto;
+  min-height: 55vh;
+}
+
+.page-content {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.page-content h1 {
+  color: var(--navy);
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.page-content h2 {
+  color: var(--navy);
+  font-size: 24px;
+  margin: 30px 0 12px;
+}
+
+.page-content p,
+.page-content li {
+  color: var(--text);
+  margin-bottom: 15px;
+}
+
+.page-content ul {
+  padding-left: 25px;
+}
+
+@media (max-width: 650px) {
+  .page-content {
+    padding: 25px;
+  }
+}
