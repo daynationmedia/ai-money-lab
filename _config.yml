@@ -6,6 +6,8 @@ tagline: "Make Money Smarter. Build More with AI."
 url: "https://daynationmedia.github.io"
 baseurl: "/ai-money-lab"
 
+include:
+  - index.html
 lang: "en-US"
 timezone: "America/New_York"
 
