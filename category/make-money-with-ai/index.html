@@ -1,0 +1,86 @@
+
+---
+layout: default
+title: "Make Money with AI"
+description: "Discover practical ways to make money with AI, build income streams, and create online business opportunities."
+permalink: /category/make-money-with-ai/
+---
+
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">AI MONEY LAB / CATEGORIES</div>
+
+      <h2>Make Money with AI</h2>
+
+      <p>
+        Discover practical ways to turn artificial intelligence
+        into real business opportunities. Explore tutorials,
+        tools, business ideas, and step-by-step guides.
+      </p>
+    </div>
+
+    <div class="article-grid">
+
+      {% assign category_posts = site.categories['make-money-with-ai'] %}
+
+      {% if category_posts %}
+
+        {% for post in category_posts %}
+
+          <article class="article-card">
+
+            {% if post.image %}
+              <img
+                class="article-image"
+                src="{{ post.image | relative_url }}"
+                alt="{{ post.title | escape }}"
+                loading="lazy">
+            {% else %}
+              <div class="article-image"></div>
+            {% endif %}
+
+            <div class="article-body">
+
+              <span class="article-category">
+                MAKE MONEY WITH AI
+              </span>
+
+              <h3>
+                <a href="{{ post.url | relative_url }}">
+                  {{ post.title }}
+                </a>
+              </h3>
+
+              <p>
+                {{ post.description | default: post.excerpt | strip_html | truncate: 140 }}
+              </p>
+
+              <a class="read-more" href="{{ post.url | relative_url }}">
+                Read Full Guide →
+              </a>
+
+            </div>
+          </article>
+
+        {% endfor %}
+
+      {% else %}
+
+        <div class="category-card">
+          <h3>Guides Coming Soon</h3>
+
+          <p>
+            We're preparing practical AI business guides
+            to help you discover new income opportunities.
+            Check back soon for our latest articles.
+          </p>
+        </div>
+
+      {% endif %}
+
+    </div>
+
+  </div>
+</section>
