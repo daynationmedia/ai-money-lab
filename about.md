@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: "About AI Money Lab"
