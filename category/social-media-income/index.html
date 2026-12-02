@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Social Media Income"
+description: "Learn how to build an audience, grow social media accounts, and create income through content, platforms, and digital strategies."
+permalink: /category/social-media-income/
+---
+
+<section class="page-container">
+  <div class="page-content">
+    <h1>Social Media Income</h1>
+
+    <p>
+      Learn how to turn social media content into business
+      opportunities. Explore audience growth strategies,
+      content creation, monetization methods, and practical
+      ways to build a sustainable online presence.
+    </p>
+
+    {% assign category_posts = site.categories['social-media-income'] %}
+
+    {% if category_posts %}
+      <div class="article-grid">
+        {% for post in category_posts %}
+          <article class="article-card">
+            <h2>
+              <a href="{{ post.url | relative_url }}">
+                {{ post.title }}
+              </a>
+            </h2>
+            <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
+            <a href="{{ post.url | relative_url }}">Read More →</a>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="category-card">
+        <h3>Social Media Guides Coming Soon</h3>
+        <p>
+          We're preparing practical guides on content strategy,
+          audience growth, platform monetization, and building
+          income through social media.
+        </p>
+      </div>
+    {% endif %}
+  </div>
+</section>
