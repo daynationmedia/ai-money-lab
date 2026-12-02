@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Side Hustles"
+description: "Explore practical side hustles, flexible income ideas, and online opportunities you can start with limited resources."
+permalink: /category/side-hustles/
+---
+
+<section class="page-container">
+  <div class="page-content">
+    <h1>Side Hustles</h1>
+
+    <p>
+      Discover realistic side hustle ideas to earn extra income,
+      build valuable skills, and create new opportunities online.
+      From beginner-friendly projects to scalable online businesses,
+      find practical guides to help you get started.
+    </p>
+
+    {% assign category_posts = site.categories['side-hustles'] %}
+
+    {% if category_posts %}
+      <div class="article-grid">
+        {% for post in category_posts %}
+          <article class="article-card">
+            <h2>
+              <a href="{{ post.url | relative_url }}">
+                {{ post.title }}
+              </a>
+            </h2>
+            <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
+            <a href="{{ post.url | relative_url }}">Read More →</a>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="category-card">
+        <h3>Side Hustle Guides Coming Soon</h3>
+        <p>
+          We're preparing actionable side hustle guides,
+          startup strategies, and realistic ways to build
+          additional income streams.
+        </p>
+      </div>
+    {% endif %}
+  </div>
+</section>
