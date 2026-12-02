@@ -1,0 +1,28 @@
+
+title: "AI Money Lab"
+description: "Discover AI tools, side hustles, and practical ways to build an online business."
+tagline: "Make Money Smarter. Build More with AI."
+
+url: "https://daynationmedia.github.io"
+baseurl: "/ai-money-lab"
+
+lang: "en-US"
+timezone: "America/New_York"
+
+markdown: kramdown
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+author:
+  name: "AI Money Lab"
+
+paginate: 9
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
