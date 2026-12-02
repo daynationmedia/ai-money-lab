@@ -1,11 +1,9 @@
-
 ---
 layout: default
 title: "Contact Us"
 description: "Get in touch with the AI Money Lab team."
 permalink: /contact/
 ---
-
 # Contact Us
 
 We'd love to hear from you!
