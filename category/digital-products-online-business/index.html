@@ -1,0 +1,48 @@
+
+---
+layout: default
+title: "Digital Products & Online Business"
+description: "Learn how to create, launch, and sell digital products while building a sustainable online business."
+permalink: /category/digital-products-online-business/
+---
+
+<section class="page-container">
+  <div class="page-content">
+    <h1>Digital Products & Online Business</h1>
+
+    <p>
+      Discover how to turn your knowledge and ideas into digital
+      products and online businesses. Explore practical guides
+      on creating, launching, marketing, and selling products
+      such as ebooks, templates, online courses, and other
+      digital resources.
+    </p>
+
+    {% assign category_posts = site.categories['digital-products-online-business'] %}
+
+    {% if category_posts %}
+      <div class="article-grid">
+        {% for post in category_posts %}
+          <article class="article-card">
+            <h2>
+              <a href="{{ post.url | relative_url }}">
+                {{ post.title }}
+              </a>
+            </h2>
+            <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
+            <a href="{{ post.url | relative_url }}">Read More →</a>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="category-card">
+        <h3>Digital Business Guides Coming Soon</h3>
+        <p>
+          We're preparing actionable guides on digital product
+          creation, online business models, marketing strategies,
+          and building sustainable revenue streams.
+        </p>
+      </div>
+    {% endif %}
+  </div>
+</section>
