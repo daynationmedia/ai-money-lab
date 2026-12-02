@@ -1,0 +1,184 @@
+
+---
+layout: default
+title: "AI Tools, Side Hustles & Online Business"
+description: "Discover powerful AI tools, profitable side hustles, and practical online business strategies."
+---
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="eyebrow">THE SMARTER WAY TO BUILD ONLINE</div>
+
+      <h1>
+        Turn AI Into Your
+        <span>Next Opportunity.</span>
+      </h1>
+
+      <p>
+        Discover AI tools, explore online income opportunities,
+        and learn practical strategies to build your digital future.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#latest-guides" class="btn btn-primary">
+          Explore Latest Guides →
+        </a>
+
+        <a href="#categories" class="btn btn-outline">
+          Discover Topics
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">EXPLORE OUR WORLD</div>
+      <h2>Find Your Next Opportunity</h2>
+      <p>Practical knowledge to help you grow in the digital economy.</p>
+    </div>
+
+    <div class="category-grid">
+
+      <a href="{{ '/categories/ai-tools/' | relative_url }}" class="category-card">
+        <div class="category-icon">🤖</div>
+        <h3>AI Tools</h3>
+        <p>Discover AI tools that save time, boost productivity, and unlock new opportunities.</p>
+      </a>
+
+      <a href="{{ '/categories/ai-income/' | relative_url }}" class="category-card">
+        <div class="category-icon">💰</div>
+        <h3>Make Money with AI</h3>
+        <p>Explore practical ways to use artificial intelligence to build income streams.</p>
+      </a>
+
+      <a href="{{ '/categories/side-hustles/' | relative_url }}" class="category-card">
+        <div class="category-icon">🚀</div>
+        <h3>Side Hustles</h3>
+        <p>Find flexible online business ideas and side projects worth exploring.</p>
+      </a>
+
+      <a href="{{ '/categories/social-media/' | relative_url }}" class="category-card">
+        <div class="category-icon">📱</div>
+        <h3>Social Media</h3>
+        <p>Learn content creation, audience growth, and social media monetization.</p>
+      </a>
+
+      <a href="{{ '/categories/online-business/' | relative_url }}" class="category-card">
+        <div class="category-icon">💻</div>
+        <h3>Online Business</h3>
+        <p>Build digital projects, websites, and sustainable online businesses.</p>
+      </a>
+
+      <a href="{{ '/categories/guides/' | relative_url }}" class="category-card">
+        <div class="category-icon">📚</div>
+        <h3>How-To Guides</h3>
+        <p>Step-by-step tutorials to turn ideas into real digital projects.</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ADVERTISEMENT PLACEHOLDER -->
+<div class="container">
+  <div class="ad-slot">
+    <span class="ad-label">Advertisement</span>
+    <div>Advertisement Space</div>
+  </div>
+</div>
+
+<!-- LATEST ARTICLES -->
+<section class="section" id="latest-guides">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">FRESH INSIGHTS</div>
+      <h2>Latest Guides & Articles</h2>
+      <p>Explore ideas, tutorials, and strategies for your next move.</p>
+    </div>
+
+    <div class="article-grid">
+
+      {% for post in site.posts limit:9 %}
+
+        <article class="article-card">
+
+          {% if post.image %}
+            <img
+              class="article-image"
+              src="{{ post.image | relative_url }}"
+              alt="{{ post.title | escape }}"
+              loading="lazy">
+          {% else %}
+            <div class="article-image"></div>
+          {% endif %}
+
+          <div class="article-body">
+
+            <span class="article-category">
+              {{ post.categories | first | default: "GUIDES" }}
+            </span>
+
+            <h3>
+              <a href="{{ post.url | relative_url }}">
+                {{ post.title }}
+              </a>
+            </h3>
+
+            <p>
+              {{ post.description | default: post.excerpt | strip_html | truncate: 115 }}
+            </p>
+
+            <a class="read-more" href="{{ post.url | relative_url }}">
+              Read Full Guide →
+            </a>
+
+          </div>
+        </article>
+
+      {% endfor %}
+
+      {% if site.posts.size == 0 %}
+        <div class="category-card">
+          <h3>Our first guides are coming soon.</h3>
+          <p>Stay tuned for practical AI tools, side hustles, and online business tutorials.</p>
+        </div>
+      {% endif %}
+
+    </div>
+
+    {% if site.posts.size > 0 %}
+      <div style="text-align:center; margin-top:35px;">
+        <a href="{{ '/blog/' | relative_url }}" class="btn btn-primary">
+          View All Articles →
+        </a>
+      </div>
+    {% endif %}
+
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="background:#192b47; padding:65px 0; text-align:center;">
+  <div class="container">
+    <div class="eyebrow">YOUR DIGITAL JOURNEY STARTS HERE</div>
+    <h2 style="color:white; font-size:32px; margin-bottom:15px;">
+      Think Smarter. Build Better.
+    </h2>
+    <p style="color:#c2cbd9; margin-bottom:25px;">
+      Explore new possibilities with AI and the digital economy.
+    </p>
+    <a href="#categories" class="btn btn-primary">
+      Explore AI Money Lab →
+    </a>
+  </div>
+</section>
