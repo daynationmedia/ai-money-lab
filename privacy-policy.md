@@ -1,11 +1,9 @@
-
 ---
 layout: default
 title: "Privacy Policy"
 description: "Read the AI Money Lab Privacy Policy to understand how we handle visitor information, cookies, and advertising."
 permalink: /privacy-policy/
 ---
-
 # Privacy Policy
 
 **Last Updated: December 2, 2026**
