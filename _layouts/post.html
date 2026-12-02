@@ -1,0 +1,67 @@
+---
+layout: default
+---
+
+<article class="post-container">
+
+  <header class="post-header">
+    <div class="post-category">
+      {% for category in page.categories %}
+        <a href="{{ '/category/' | append: category | append: '/' | relative_url }}">
+          {{ category | replace: '-', ' ' | capitalize }}
+        </a>
+      {% endfor %}
+    </div>
+
+    <h1>{{ page.title }}</h1>
+
+    {% if page.description %}
+      <p class="post-description">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="post-meta">
+      <span>By {{ site.author.name }}</span>
+      <span>•</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">
+        {{ page.date | date: "%B %d, %Y" }}
+      </time>
+    </div>
+  </header>
+
+  <div class="post-ad ad-top">
+    <span>Advertisement</span>
+    <!-- Adsterra banner code goes here -->
+  </div>
+
+  <div class="post-layout">
+
+    <aside class="post-sidebar">
+      <div class="toc-box">
+        <h3>In This Guide</h3>
+        <nav id="post-toc">
+          <p>Explore the sections below.</p>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="post-main">
+
+      <div class="post-content" id="post-content">
+        {{ content }}
+      </div>
+
+      <div class="post-ad ad-middle">
+        <span>Advertisement</span>
+        <!-- Adsterra native banner code goes here -->
+      </div>
+
+      <div class="post-bottom">
+        <h3>Keep Exploring</h3>
+        <p>Discover more practical guides from AI Money Lab.</p>
+        <a href="{{ '/blog/' | relative_url }}">Explore All Articles →</a>
+      </div>
+
+    </div>
+  </div>
+
+</article>
