@@ -2,7 +2,7 @@
 layout: post
 title: "How to Create and Sell a Budget Spreadsheet in 2027"
 description: "Learn how to create a practical budget spreadsheet, validate buyer demand, choose a selling platform, price your product, and get your first customers."
-date: 2026-12-03
+date: 2026-12-03 00:00:00 +0700
 categories: [digital-products-online-business]
 ---
 
