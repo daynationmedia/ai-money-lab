@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "How to Start a Short-Form Video Editing Side Hustle in 2027"
