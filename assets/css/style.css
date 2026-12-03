@@ -856,3 +856,56 @@ img {
 .post-meta {
   justify-content: center;
 }
+
+/* =================================
+   ARTICLE HEADER & BANNER ALIGNMENT
+================================= */
+
+/* Header sejajar dengan area artikel */
+.post-header {
+  width: min(940px, 100%);
+  margin: 0 auto 35px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.post-header .post-category {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.post-header .post-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Top and bottom banner */
+.post-ad.ad-top,
+.post-ad.ad-bottom {
+  width: 100%;
+  max-width: 940px;
+  margin: 25px auto;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Advertisement label */
+.post-ad.ad-top > span,
+.post-ad.ad-bottom > span {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Banner content alignment */
+.post-ad.ad-top iframe,
+.post-ad.ad-bottom iframe {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+}
