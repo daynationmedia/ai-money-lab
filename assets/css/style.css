@@ -980,3 +980,51 @@ img {
     white-space: nowrap;
   }
 }
+
+/* =================================
+   AI MONEY LAB - ARTICLE THUMBNAILS
+================================= */
+
+.article-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  background: #101c32;
+}
+
+.article-image-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 35%, #29466c 0%, transparent 55%),
+    linear-gradient(135deg, #101c32, #192b47);
+  color: #d6b779;
+}
+
+.article-image-placeholder span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #ffffff;
+  opacity: 0.75;
+}
+
+.article-image-placeholder strong {
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: 1px;
+  color: #d6b779;
+}
+
+@media (max-width: 600px) {
+  .article-image-placeholder strong {
+    font-size: 16px;
+  }
+}
