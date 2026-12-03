@@ -4,7 +4,9 @@ layout: default
 
 <article class="post-container">
 
+  <!-- ARTICLE HEADER -->
   <header class="post-header">
+
     <div class="post-category">
       {% for category in page.categories %}
         <a href="{{ '/category/' | append: category | append: '/' | relative_url }}">
@@ -26,43 +28,78 @@ layout: default
         {{ page.date | date: "%B %d, %Y" }}
       </time>
     </div>
+
   </header>
 
+  <!-- TOP BANNER -->
   <div class="post-ad ad-top">
     <span>Advertisement</span>
-    <!-- Adsterra banner code goes here -->
+    <!-- Adsterra top banner code -->
   </div>
 
+  <!-- THREE COLUMN ARTICLE LAYOUT -->
   <div class="post-layout">
 
-    <aside class="post-sidebar">
+    <!-- LEFT SIDEBAR: TABLE OF CONTENTS -->
+    <aside class="post-sidebar post-left-sidebar">
+
       <div class="toc-box">
         <h3>In This Guide</h3>
+
         <nav id="post-toc">
           <p>Explore the sections below.</p>
         </nav>
       </div>
+
     </aside>
 
-    <div class="post-main">
+    <!-- CENTER: MAIN ARTICLE -->
+    <main class="post-main">
 
       <div class="post-content" id="post-content">
         {{ content }}
       </div>
 
-      <div class="post-ad ad-middle">
+      <!-- IN-CONTENT AD: WILL BE MOVED BY JAVASCRIPT -->
+      <div class="post-ad ad-middle" id="in-content-ad-slot">
         <span>Advertisement</span>
-        <!-- Adsterra native banner code goes here -->
+        <!-- Adsterra in-content banner code -->
       </div>
 
       <div class="post-bottom">
         <h3>Keep Exploring</h3>
         <p>Discover more practical guides from AI Money Lab.</p>
-        <a href="{{ '/blog/' | relative_url }}">Explore All Articles →</a>
+
+        <a href="{{ '/blog/' | relative_url }}">
+          Explore All Articles →
+        </a>
       </div>
 
-    </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR: ADVERTISEMENT -->
+    <aside class="post-right-sidebar">
+
+      <div class="sidebar-ad ad-sidebar">
+        <span>Advertisement</span>
+        <!-- Adsterra vertical banner code -->
+      </div>
+
+      <div class="sidebar-ad ad-sidebar-secondary">
+        <span>Advertisement</span>
+        <!-- Adsterra secondary banner code -->
+      </div>
+
+    </aside>
+
+  </div>
+
+  <!-- BOTTOM BANNER -->
+  <div class="post-ad ad-bottom">
+    <span>Advertisement</span>
+    <!-- Adsterra bottom banner code -->
   </div>
 
 </article>
+
 <script src="{{ '/assets/js/article.js' | relative_url }}"></script>
