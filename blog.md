@@ -30,13 +30,18 @@ permalink: /blog/
               alt="{{ post.title | escape }}"
               loading="lazy">
           {% else %}
-            <div class="article-image"></div>
+            <div class="article-image article-image-placeholder">
+              <span>AI MONEY LAB</span>
+              <strong>
+                {{ post.categories | first | replace: "-", " " | upcase | default: "GUIDES" }}
+              </strong>
+            </div>
           {% endif %}
 
           <div class="article-body">
 
             <span class="article-category">
-              {{ post.categories | first | default: "GUIDES" }}
+              {{ post.categories | first | replace: "-", " " | upcase | default: "GUIDES" }}
             </span>
 
             <h3>
