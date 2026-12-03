@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "How to Create and Sell a Budget Spreadsheet in 2027"
