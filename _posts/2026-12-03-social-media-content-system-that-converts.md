@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "How to Build a Social Media Content System That Turns Views into Customers"
