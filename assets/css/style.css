@@ -798,30 +798,33 @@ img {
 
 /* RIGHT FLOATING AD SIDEBAR */
 
+
 .post-right-sidebar {
   position: sticky;
   top: 105px;
   min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
+  width: 300px;
 }
 
 .sidebar-ad {
+  width: 100%;
+  min-height: 250px;
   background: #ffffff;
   border: 1px solid #e9e5dc;
   border-radius: 12px;
   padding: 12px;
-  min-height: 280px;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  text-align: center;
   box-shadow: 0 8px 24px rgba(16,28,50,.05);
+  overflow: hidden;
 }
 
-.ad-sidebar-secondary {
-  min-height: 250px;
+.sidebar-ad > span {
+  display: block;
+  color: #999;
+  font-size: 11px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
 }
 
 /* ARTICLE FOOTER */
