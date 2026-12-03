@@ -1,46 +1,68 @@
 ---
 layout: default
 title: "Social Media Income"
-description: "Learn how to build an audience, grow social media accounts, and create income through content, platforms, and digital strategies."
+description: "Learn how to grow an audience, create engaging content, and monetize social media platforms."
 permalink: /category/social-media-income/
 ---
 
-<section class="page-container">
-  <div class="page-content">
-    <h1>Social Media Income</h1>
+<section class="section">
+  <div class="container">
 
-    <p>
-      Learn how to turn social media content into business
-      opportunities. Explore audience growth strategies,
-      content creation, monetization methods, and practical
-      ways to build a sustainable online presence.
-    </p>
+    <div class="section-heading">
+      <div class="eyebrow">AI MONEY LAB / CATEGORIES</div>
+      <h2>Social Media Income</h2>
+      <p>
+        Learn how to turn social media into a business.
+        Discover content strategies, audience growth,
+        monetization methods, and practical tutorials.
+      </p>
+    </div>
 
-    {% assign category_posts = site.categories['social-media-income'] %}
+    <div class="article-grid">
+      {% assign category_posts = site.categories['social-media-income'] %}
 
-    {% if category_posts %}
-      <div class="article-grid">
+      {% if category_posts %}
         {% for post in category_posts %}
           <article class="article-card">
-            <h2>
-              <a href="{{ post.url | relative_url }}">
-                {{ post.title }}
+
+            {% if post.image %}
+              <img class="article-image"
+                   src="{{ post.image | relative_url }}"
+                   alt="{{ post.title | escape }}"
+                   loading="lazy">
+            {% else %}
+              <div class="article-image article-image-placeholder">
+                <span>AI MONEY LAB</span>
+                <strong>SOCIAL MEDIA INCOME</strong>
+              </div>
+            {% endif %}
+
+            <div class="article-body">
+              <span class="article-category">SOCIAL MEDIA INCOME</span>
+
+              <h3>
+                <a href="{{ post.url | relative_url }}">
+                  {{ post.title }}
+                </a>
+              </h3>
+
+              <p>
+                {{ post.description | default: post.excerpt | strip_html | truncate: 140 }}
+              </p>
+
+              <a class="read-more" href="{{ post.url | relative_url }}">
+                Read Full Guide →
               </a>
-            </h2>
-            <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
-            <a href="{{ post.url | relative_url }}">Read More →</a>
+            </div>
           </article>
         {% endfor %}
-      </div>
-    {% else %}
-      <div class="category-card">
-        <h3>Social Media Guides Coming Soon</h3>
-        <p>
-          We're preparing practical guides on content strategy,
-          audience growth, platform monetization, and building
-          income through social media.
-        </p>
-      </div>
-    {% endif %}
+      {% else %}
+        <div class="category-card">
+          <h3>Guides Coming Soon</h3>
+          <p>We're preparing social media growth and monetization guides. Check back soon.</p>
+        </div>
+      {% endif %}
+    </div>
+
   </div>
 </section>
