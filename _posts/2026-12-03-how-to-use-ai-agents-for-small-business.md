@@ -2,7 +2,7 @@
 layout: post
 title: "How to Use AI Agents to Automate a Small Business in 2027"
 description: "Learn how small businesses can use AI agents to handle repetitive tasks, improve customer support, organize leads, and build safer automated workflows."
-date: 2026-12-03
+date: 2026-12-03 00:00:00 +0700
 categories: [ai-tools]
 ---
 
