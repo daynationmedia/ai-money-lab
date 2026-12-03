@@ -1,47 +1,68 @@
 ---
 layout: default
 title: "Digital Products & Online Business"
-description: "Learn how to create, launch, and sell digital products while building a sustainable online business."
+description: "Learn how to create digital products, launch online businesses, and build scalable income streams."
 permalink: /category/digital-products-online-business/
 ---
 
-<section class="page-container">
-  <div class="page-content">
-    <h1>Digital Products & Online Business</h1>
+<section class="section">
+  <div class="container">
 
-    <p>
-      Discover how to turn your knowledge and ideas into digital
-      products and online businesses. Explore practical guides
-      on creating, launching, marketing, and selling products
-      such as ebooks, templates, online courses, and other
-      digital resources.
-    </p>
+    <div class="section-heading">
+      <div class="eyebrow">AI MONEY LAB / CATEGORIES</div>
+      <h2>Digital Products & Online Business</h2>
+      <p>
+        Learn how to create and sell digital products,
+        launch online businesses, and build sustainable
+        income streams with practical strategies.
+      </p>
+    </div>
 
-    {% assign category_posts = site.categories['digital-products-online-business'] %}
+    <div class="article-grid">
+      {% assign category_posts = site.categories['digital-products-online-business'] %}
 
-    {% if category_posts %}
-      <div class="article-grid">
+      {% if category_posts %}
         {% for post in category_posts %}
           <article class="article-card">
-            <h2>
-              <a href="{{ post.url | relative_url }}">
-                {{ post.title }}
+
+            {% if post.image %}
+              <img class="article-image"
+                   src="{{ post.image | relative_url }}"
+                   alt="{{ post.title | escape }}"
+                   loading="lazy">
+            {% else %}
+              <div class="article-image article-image-placeholder">
+                <span>AI MONEY LAB</span>
+                <strong>DIGITAL BUSINESS</strong>
+              </div>
+            {% endif %}
+
+            <div class="article-body">
+              <span class="article-category">DIGITAL PRODUCTS</span>
+
+              <h3>
+                <a href="{{ post.url | relative_url }}">
+                  {{ post.title }}
+                </a>
+              </h3>
+
+              <p>
+                {{ post.description | default: post.excerpt | strip_html | truncate: 140 }}
+              </p>
+
+              <a class="read-more" href="{{ post.url | relative_url }}">
+                Read Full Guide →
               </a>
-            </h2>
-            <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
-            <a href="{{ post.url | relative_url }}">Read More →</a>
+            </div>
           </article>
         {% endfor %}
-      </div>
-    {% else %}
-      <div class="category-card">
-        <h3>Digital Business Guides Coming Soon</h3>
-        <p>
-          We're preparing actionable guides on digital product
-          creation, online business models, marketing strategies,
-          and building sustainable revenue streams.
-        </p>
-      </div>
-    {% endif %}
+      {% else %}
+        <div class="category-card">
+          <h3>Guides Coming Soon</h3>
+          <p>We're preparing digital product and online business guides. Check back soon.</p>
+        </div>
+      {% endif %}
+    </div>
+
   </div>
 </section>
