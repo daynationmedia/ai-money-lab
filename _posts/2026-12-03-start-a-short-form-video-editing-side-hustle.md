@@ -2,7 +2,7 @@
 layout: post
 title: "How to Start a Short-Form Video Editing Side Hustle in 2027"
 description: "Learn how to start a short-form video editing side hustle, find your first clients, create a portfolio, set your prices, and deliver videos businesses need."
-date: 2026-12-03
+date: 2026-12-03 00:00:00 +0700
 categories: [side-hustles]
 ---
 
