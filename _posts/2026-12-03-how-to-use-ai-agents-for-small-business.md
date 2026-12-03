@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "How to Use AI Agents to Automate a Small Business in 2027"
