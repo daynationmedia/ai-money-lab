@@ -916,3 +916,67 @@ img {
   margin-left: 0;
   margin-right: 0;
 }
+
+/* =================================
+   ARTICLE TABLE - AUTOMATIC STYLING
+================================= */
+
+.post-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  background: #ffffff;
+  border: 1px solid #e5e8ee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.post-content thead {
+  background: #101c32;
+  color: #ffffff;
+}
+
+.post-content th {
+  padding: 15px 18px;
+  text-align: left;
+  font-weight: 700;
+  color: #d6b779;
+  border-bottom: 2px solid #d6b779;
+}
+
+.post-content td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #e8eaf0;
+  color: #263247;
+}
+
+.post-content tbody tr:nth-child(even) {
+  background: #f7f8fb;
+}
+
+.post-content tbody tr:hover {
+  background: #f4f1e9;
+}
+
+.post-content tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 700px) {
+  .post-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    font-size: 13px;
+  }
+
+  .post-content th,
+  .post-content td {
+    padding: 11px 13px;
+    white-space: nowrap;
+  }
+}
