@@ -15,7 +15,7 @@ description: "Discover powerful AI tools, profitable side hustles, and practical
         <span>Next Opportunity.</span>
       </h1>
 
-      <p>
+      <p style="color:#d6b779;">
         Discover AI tools, explore online income opportunities,
         and learn practical strategies to build your digital future.
       </p>
@@ -35,7 +35,6 @@ description: "Discover powerful AI tools, profitable side hustles, and practical
 </section>
 
 <!-- CATEGORIES -->
-
 <section class="section" id="categories">
   <div class="container">
 
@@ -80,6 +79,7 @@ description: "Discover powerful AI tools, profitable side hustles, and practical
     </div>
   </div>
 </section>
+
 <!-- ADVERTISEMENT PLACEHOLDER -->
 <div class="container">
   <div class="ad-slot">
@@ -111,13 +111,18 @@ description: "Discover powerful AI tools, profitable side hustles, and practical
               alt="{{ post.title | escape }}"
               loading="lazy">
           {% else %}
-            <div class="article-image"></div>
+            <div class="article-image article-image-placeholder">
+              <span>AI MONEY LAB</span>
+              <strong>
+                {{ post.categories | first | replace: "-", " " | upcase | default: "GUIDES" }}
+              </strong>
+            </div>
           {% endif %}
 
           <div class="article-body">
 
             <span class="article-category">
-              {{ post.categories | first | default: "GUIDES" }}
+              {{ post.categories | first | replace: "-", " " | upcase | default: "GUIDES" }}
             </span>
 
             <h3>
