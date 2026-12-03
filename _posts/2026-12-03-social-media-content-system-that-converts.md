@@ -2,7 +2,7 @@
 layout: post
 title: "How to Build a Social Media Content System That Turns Views into Customers"
 description: "Stop posting randomly. Learn how to build a repeatable social media content system using short videos, longer content, clear calls to action, and performance tracking."
-date: 2026-12-03
+date: 2026-12-03 00:00:00 +0700
 categories: [social-media-income]
 ---
 
