@@ -46,11 +46,19 @@
     </div>
   </header>
 
+ {% if page.layout == "post" %}
+
+  {{ content }}
+
+{% else %}
+
   <main class="page-container">
-  <div class="page-content">
-    {{ content }}
-  </div>
-</main>
+    <div class="page-content">
+      {{ content }}
+    </div>
+  </main>
+
+{% endif %}
 
   <footer class="site-footer">
     <div class="container footer-inner">
