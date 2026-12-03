@@ -138,11 +138,11 @@ Create these tabs:
 
 | Tab | Purpose |
 |---|---|
-| Start Here | Instructions |
+| Start Here     | Instructions |
 | Monthly Budget | Planned versus actual spending |
-| Transactions | Income and expense entries |
-| Savings Goals | Savings progress |
-| Dashboard | Financial overview |
+| Transactions   | Income and expense entries |
+| Savings Goals  | Savings progress |
+| Dashboard      | Financial overview |
 
 Use simple formulas and test them carefully.
 
