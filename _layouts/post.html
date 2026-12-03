@@ -1,3 +1,4 @@
+
 ---
 layout: default
 ---
@@ -37,58 +38,60 @@ layout: default
     <!-- Adsterra top banner code -->
   </div>
 
-  <!-- THREE COLUMN ARTICLE LAYOUT -->
-  <div class="post-layout">
+  <!-- ARTICLE + INDEPENDENT SIDEBAR -->
+  <div class="post-page-layout">
 
-    <!-- LEFT SIDEBAR: TABLE OF CONTENTS -->
-    <aside class="post-sidebar post-left-sidebar">
+    <!-- READING AREA -->
+    <div class="post-reading-layout">
 
-      <div class="toc-box">
-        <h3>In This Guide</h3>
+      <!-- LEFT: TABLE OF CONTENTS -->
+      <aside class="post-sidebar post-left-sidebar">
+        <div class="toc-box">
+          <h3>In This Guide</h3>
+          <nav id="post-toc">
+            <p>Explore the sections below.</p>
+          </nav>
+        </div>
+      </aside>
 
-        <nav id="post-toc">
-          <p>Explore the sections below.</p>
-        </nav>
+      <!-- CENTER: MAIN ARTICLE -->
+      <main class="post-main">
+
+        <div class="post-content" id="post-content">
+          {{ content }}
+        </div>
+
+        <!-- IN-CONTENT AD -->
+        <div class="post-ad ad-middle" id="in-content-ad-slot">
+          <span>Advertisement</span>
+          <!-- Existing in-content Adsterra code goes here -->
+        </div>
+
+        <!-- ARTICLE FOOTER -->
+        <div class="post-bottom">
+          <h3>Keep Exploring</h3>
+          <p>Discover more practical guides from AI Money Lab.</p>
+          <a href="{{ '/blog/' | relative_url }}">
+            Explore All Articles →
+          </a>
+        </div>
+
+      </main>
+
+    </div>
+
+    <!-- RIGHT: INDEPENDENT ADVERTISING AREA -->
+    <aside class="post-right-sidebar">
+
+      <div class="sidebar-ad">
+        <span>Advertisement</span>
+
+        <script async fetchpriority="high" data-cfasync="false" src="https://czernik.org/21/5cd18d20f7bfa789442507f2063799bc"></script>
+        <div id="container-5cd18d20f7bfa789442507f2063799bc"></div>
+
       </div>
 
     </aside>
-
-    <!-- CENTER: MAIN ARTICLE -->
-    <main class="post-main">
-
-      <div class="post-content" id="post-content">
-        {{ content }}
-      </div>
-
-      <!-- IN-CONTENT AD: WILL BE MOVED BY JAVASCRIPT -->
-      <div class="post-ad ad-middle" id="in-content-ad-slot">
-        <span>Advertisement</span>
-        <!-- Adsterra in-content banner code -->
-      </div>
-
-      <div class="post-bottom">
-        <h3>Keep Exploring</h3>
-        <p>Discover more practical guides from AI Money Lab.</p>
-
-        <a href="{{ '/blog/' | relative_url }}">
-          Explore All Articles →
-        </a>
-      </div>
-
-    </main>
-
-   
-<!-- RIGHT SIDEBAR: ADSTERRA NATIVE BANNER -->
-<aside class="post-right-sidebar">
-  <div class="sidebar-ad ad-sidebar">
-    <span>Advertisement</span>
-
-    <script async fetchpriority="high" data-cfasync="false" src="https://czernik.org/21/5cd18d20f7bfa789442507f2063799bc"></script>
-    <div id="container-5cd18d20f7bfa789442507f2063799bc"></div>
-
-  </div>
-</aside>
-
 
   </div>
 
