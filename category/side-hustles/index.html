@@ -1,46 +1,68 @@
 ---
 layout: default
 title: "Side Hustles"
-description: "Explore practical side hustles, flexible income ideas, and online opportunities you can start with limited resources."
+description: "Discover practical side hustles, flexible income ideas, and realistic ways to earn extra money online."
 permalink: /category/side-hustles/
 ---
 
-<section class="page-container">
-  <div class="page-content">
-    <h1>Side Hustles</h1>
+<section class="section">
+  <div class="container">
 
-    <p>
-      Discover realistic side hustle ideas to earn extra income,
-      build valuable skills, and create new opportunities online.
-      From beginner-friendly projects to scalable online businesses,
-      find practical guides to help you get started.
-    </p>
+    <div class="section-heading">
+      <div class="eyebrow">AI MONEY LAB / CATEGORIES</div>
+      <h2>Side Hustles</h2>
+      <p>
+        Discover practical side hustles, explore flexible
+        income opportunities, and learn how to turn your
+        skills into a profitable business.
+      </p>
+    </div>
 
-    {% assign category_posts = site.categories['side-hustles'] %}
+    <div class="article-grid">
+      {% assign category_posts = site.categories['side-hustles'] %}
 
-    {% if category_posts %}
-      <div class="article-grid">
+      {% if category_posts %}
         {% for post in category_posts %}
           <article class="article-card">
-            <h2>
-              <a href="{{ post.url | relative_url }}">
-                {{ post.title }}
+
+            {% if post.image %}
+              <img class="article-image"
+                   src="{{ post.image | relative_url }}"
+                   alt="{{ post.title | escape }}"
+                   loading="lazy">
+            {% else %}
+              <div class="article-image article-image-placeholder">
+                <span>AI MONEY LAB</span>
+                <strong>SIDE HUSTLES</strong>
+              </div>
+            {% endif %}
+
+            <div class="article-body">
+              <span class="article-category">SIDE HUSTLES</span>
+
+              <h3>
+                <a href="{{ post.url | relative_url }}">
+                  {{ post.title }}
+                </a>
+              </h3>
+
+              <p>
+                {{ post.description | default: post.excerpt | strip_html | truncate: 140 }}
+              </p>
+
+              <a class="read-more" href="{{ post.url | relative_url }}">
+                Read Full Guide →
               </a>
-            </h2>
-            <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
-            <a href="{{ post.url | relative_url }}">Read More →</a>
+            </div>
           </article>
         {% endfor %}
-      </div>
-    {% else %}
-      <div class="category-card">
-        <h3>Side Hustle Guides Coming Soon</h3>
-        <p>
-          We're preparing actionable side hustle guides,
-          startup strategies, and realistic ways to build
-          additional income streams.
-        </p>
-      </div>
-    {% endif %}
+      {% else %}
+        <div class="category-card">
+          <h3>Guides Coming Soon</h3>
+          <p>We're preparing practical side hustle guides. Check back soon.</p>
+        </div>
+      {% endif %}
+    </div>
+
   </div>
 </section>
